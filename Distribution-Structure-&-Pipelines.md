@@ -1,4 +1,4 @@
-### Distribution Structure & Pipelines
+# 2. Distribution Structure & Pipelines
 
 **What's new in this release?** 
 
