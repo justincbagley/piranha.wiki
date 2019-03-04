@@ -72,3 +72,5 @@ After doing this, ```PIrANHA``` should run "out-of-the-box" from most any folder
 | .sfs                   | ```easySFS```                                   |
 | Exabayes\_topologies.\* | ```ExaBayes```                                  |
 | Exabayes\_parameters.\* | ```ExaBayes```                                  |
+
+[<< Back (Review existing pipelines)](https://github.com/justincbagley/PIrANHA/wiki/Distribution-Structure-&-Pipelines) | [Next >>]()
