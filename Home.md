@@ -1,3 +1,5 @@
+<a href="http://imgur.com/qLNrh5B"><img src="http://i.imgur.com/qLNrh5B.png" title="source: Justin C. Bagley" width=60% height=60% align="center" /></a>
+
 Welcome to the PIrANHA wiki!
 
 This wiki is _under construction_. 🚧 
