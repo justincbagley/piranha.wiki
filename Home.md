@@ -133,7 +133,7 @@ We are working on a paper describing PIrANHA while we develop towards major rele
 
 ## Contact Info
 
-Questions? Bug reports? Suggestions? Feature requests for existing functions, or requests for new functions? Get in touch [here](https://github.com/justincbagley/piranha/wiki/6.-Contact).
+Questions? Comments? Concerns? Bug fix requests? Feature requests for existing functions, or requests for new functions? If so, please get in touch [here](https://github.com/justincbagley/piranha/wiki/6.-Contact).
 
 ## License
 
