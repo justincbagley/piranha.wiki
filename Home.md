@@ -120,7 +120,6 @@ Conduct post-processing of results from standard evolutionary analysis programs 
 # Process output from MrBayes:
 
     piranha -f MrBayesPostProc
-# Process 
 ```
 
 Use the documentation links in the sidebar at _right_ to navigate this documentation and learn more about PIrANHA, and [contact the author for technical support](https://github.com/justincbagley/piranha/wiki/6.-Contact) or [raise an issue](https://github.com/justincbagley/piranha/issues).
