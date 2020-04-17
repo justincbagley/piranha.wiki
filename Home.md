@@ -51,14 +51,20 @@ cp brew_piranha ~/bin/ ; # makes installer available from command line, for futu
 
 Get the help text and a list of functions available in PIrANHA like so: 
 
-```
+```bash
 piranha -h
 piranha -f list
 ```
 
+Get the help text for a particular function: 
+
+```bash
+piranha -f <function> -h
+```
+
 Convert between DNA alignment formats like so:
 
-```
+```bash
 # Convert FASTA to PHYLIP:
 
     piranha -f FASTA2PHYLIP -f 1 -i <inputFASTA> -k 1 -v 1     # Single PHYLIP file
@@ -95,7 +101,7 @@ Convert between DNA alignment formats like so:
 
 Concatenate DNA sequence alignments (e.g. genes) like so:
 
-```
+```bash
 # Create <taxonNamesSpaces> file with getTaxonNames function (creates file '<numTips>_taxon_names_spaces.txt'):
 
     piranha -f getTaxonNames -n <numTips>
@@ -112,7 +118,7 @@ Concatenate DNA sequence alignments (e.g. genes) like so:
 
 Phase consensus sequences from HTS (e.g. targeted sequence capture) using reference:
 
-```
+```bash
 # Phase alleles with default settings (creates intermediate files and final, unaligned phased FASTAs):
 
     piranha -f phaseAlleles -i <input> -o <output> -r <reference>
@@ -124,7 +130,7 @@ Phase consensus sequences from HTS (e.g. targeted sequence capture) using refere
 
 Run standard evolutionary analysis programs (run with -h for help text first):
 
-```
+```bash
 # Run BEAST:
 
     piranha -f BEASTRunner
@@ -150,7 +156,7 @@ Run standard evolutionary analysis programs (run with -h for help text first):
 
 Conduct post-processing of results from standard evolutionary analysis programs (run with -h for help text first):
 
-```
+```bash
 # Process output from BEAST:
 
     piranha -f MLEResultsProc
