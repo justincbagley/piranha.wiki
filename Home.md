@@ -34,7 +34,9 @@ Homebrew install
 brew tap justincbagley/homebrew-piranha
 brew update
 brew install piranha
-alias piranha="/usr/local/Cellar/piranha/0.4a2/piranha"  ## Add to ~/.bash_profile etc. for automatic loading
+echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
+echo "alias piranha=\"/usr/local/Cellar/piranha/0.4a2/piranha\"" >> ~/.bash_profile ; ## Add to ~/.bash_profile etc. for automatic loading
+source ~/.bash_profile ;
 
 ## OR 1B. Automated Homebrew install using installer:
 cd ~ ; 
