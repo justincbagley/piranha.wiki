@@ -45,6 +45,7 @@ cd piranha-master/ ;
 cd install/ ;
 chmod u+x ./* ;
 brew_piranha ;
+source ~/.bash_profile ;
 #
 cp brew_piranha ~/bin/ ; # makes installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual)
 ```
