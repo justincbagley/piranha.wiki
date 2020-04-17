@@ -9,13 +9,42 @@ PIrANHA provides a set of tools for automating file processing and analysis in (
 
 >_NOTE:_ By convention, in all content we refer to this software package as "PIrANHA" and we write the name of the main script in the package as `piranha`.
 
-Download PIrANHA [here](https://github.com/justincbagley/piranha/releases) or install it with Homebrew:
+Downloading PIrANHA is easy, with two options: local install or Homebrew install.
 
+Local install
+
+```bash
+## 1. Download latest release using git and move into piranha directory:
+cd ~ ; 
+git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
+cd piranha-master/ ;
+
+## 2. Install:
+cd install/ ;
+chmod u+x ./* ;
+local_piranha ;
+#
+cp local_piranha ~/bin/ ; # makes installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual)
 ```
+
+Homebrew install
+
+```bash
+## 1A. Homebrew install 'by-hand':
 brew tap justincbagley/homebrew-piranha
 brew update
 brew install piranha
-alias piranha="/usr/local/Cellar/piranha/0.4a/piranha"  ## Add to ~/.bash_profile etc. for automatic loading
+alias piranha="/usr/local/Cellar/piranha/0.4a2/piranha"  ## Add to ~/.bash_profile etc. for automatic loading
+
+## OR 1B. Automated Homebrew install using installer:
+cd ~ ; 
+git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
+cd piranha-master/ ;
+cd install/ ;
+chmod u+x ./* ;
+brew_piranha ;
+#
+cp brew_piranha ~/bin/ ; # makes installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual)
 ```
 
 Get the help text and a list of functions available in PIrANHA like so: 
