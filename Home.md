@@ -108,6 +108,18 @@ Concatenate DNA sequence alignments (e.g. genes) like so:
 
 ```
 
+Phase consensus sequences from HTS (e.g. targeted sequence capture) using reference:
+
+```
+# Phase alleles with default settings (creates intermediate files and final, unaligned phased FASTAs):
+
+    piranha -f phaseAlleles -i <input> -o <output> -r <reference>
+
+# Phase alleles while masking reference indels (insertions/deletions) in final, unaligned phased FASTAs:
+
+    piranha -f phaseAlleles -i <input> -o <output> -r <reference> -m 1
+```
+
 Run standard evolutionary analysis programs (run with -h for help text first):
 
 ```
@@ -166,13 +178,13 @@ Questions? Comments? Concerns? Bug fix requests? Feature requests for existing f
 
 ## License
 
-All code within **PIrANHA v0.4a** repository is available "AS IS" under a 3-Clause BSD license. See the [LICENSE](LICENSE) file for more information.
+All code within **PIrANHA v0.4a2** repository is available "AS IS" under a 3-Clause BSD license. See the [LICENSE](LICENSE) file for more information.
 
 ## Citation
 
 If you use scripts from this repository as part of your published research, please cite the repository as follows (also see DOI information below): 
   
-- Bagley, J.C. 2020. PIrANHA v0.4a. GitHub repository, Available at: http://github.com/justincbagley/PIrANHA.
+- Bagley, J.C. 2020. PIrANHA v0.4a2. GitHub repository, Available at: http://github.com/justincbagley/PIrANHA.
 
 Alternatively, provide the following link to this software repository in your manuscript:
 
@@ -182,11 +194,11 @@ Alternatively, provide the following link to this software repository in your ma
 
 The DOI for PIrANHA, via [Zenodo](https://zenodo.org) (also indexed by [OpenAIRE](https://explore.openaire.eu/)), is as follows:  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.596766.svg)](https://doi.org/10.5281/zenodo.596766). Here are some examples of citing PIrANHA using the DOI: 
   
-  Bagley, J.C. 2020. PIrANHA v0.4a. GitHub package, Available at: http://doi.org/10.5281/zenodo.596766.
+  Bagley, J.C. 2020. PIrANHA v0.4a2. GitHub package, Available at: http://doi.org/10.5281/zenodo.596766.
 
   Bagley, J.C. 2020. PIrANHA. Zenodo, Available at: http://doi.org/10.5281/zenodo.596766.  
 
 
-April 13, 2020 Justin C. Bagley, St. Louis, MO, USA
+April 17, 2020 Justin C. Bagley, St. Louis, MO, USA
 
 [Next (Introduction) >>](https://github.com/justincbagley/piranha/wiki/1.-Introduction)
