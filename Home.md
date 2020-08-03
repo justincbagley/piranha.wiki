@@ -232,6 +232,6 @@ The DOI for PIrANHA, via [Zenodo](https://zenodo.org) (also indexed by [OpenAIRE
   Bagley, J.C. 2020. PIrANHA. Zenodo, Available at: http://doi.org/10.5281/zenodo.596766.  
 
 
-April 17, 2020 Justin C. Bagley, St. Louis, MO, USA
+July 31, 2020 Justin C. Bagley, Jacksonville, AL, USA
 
 [Next (Introduction) >>](https://github.com/justincbagley/piranha/wiki/1.-Introduction)
