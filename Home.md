@@ -35,7 +35,7 @@ brew tap justincbagley/homebrew-piranha
 brew update
 brew install piranha
 echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
-echo "alias piranha=\"/usr/local/Cellar/piranha/0.4a2/piranha\"" >> ~/.bash_profile ; ## Add to ~/.bash_profile etc. for automatic loading
+echo "alias piranha=\"/usr/local/Cellar/piranha/0.4a3/piranha\"" >> ~/.bash_profile ; ## Add to ~/.bash_profile etc. for automatic loading
 source ~/.bash_profile ;
 
 ## OR 1B. Automated Homebrew install using installer:
@@ -217,7 +217,7 @@ All code within **PIrANHA v0.4a2** repository is available "AS IS" under a 3-Cla
 
 If you use scripts from this repository as part of your published research, please cite the repository as follows (also see DOI information below): 
   
-- Bagley, J.C. 2020. PIrANHA v0.4a2. GitHub repository, Available at: http://github.com/justincbagley/PIrANHA.
+- Bagley, J.C. 2020. PIrANHA v0.4a3. GitHub repository, Available at: http://github.com/justincbagley/PIrANHA.
 
 Alternatively, provide the following link to this software repository in your manuscript:
 
@@ -227,11 +227,11 @@ Alternatively, provide the following link to this software repository in your ma
 
 The DOI for PIrANHA, via [Zenodo](https://zenodo.org) (also indexed by [OpenAIRE](https://explore.openaire.eu/)), is as follows:  [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.596766.svg)](https://doi.org/10.5281/zenodo.596766). Here are some examples of citing PIrANHA using the DOI: 
   
-  Bagley, J.C. 2020. PIrANHA v0.4a2. GitHub package, Available at: http://doi.org/10.5281/zenodo.596766.
+  Bagley, J.C. 2020. PIrANHA v0.4a3. GitHub package, Available at: http://doi.org/10.5281/zenodo.596766.
 
   Bagley, J.C. 2020. PIrANHA. Zenodo, Available at: http://doi.org/10.5281/zenodo.596766.  
 
 
-July 31, 2020 Justin C. Bagley, Jacksonville, AL, USA
+November 3, 2020 Justin C. Bagley, Jacksonville, AL, USA
 
 [Next (Introduction) >>](https://github.com/justincbagley/piranha/wiki/1.-Introduction)
