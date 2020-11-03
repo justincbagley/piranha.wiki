@@ -211,7 +211,7 @@ Questions? Comments? Concerns? Bug fix requests? Feature requests for existing f
 
 ## License
 
-All code within **PIrANHA v0.4a2** repository is available "AS IS" under a 3-Clause BSD license. See the [LICENSE](LICENSE) file for more information.
+All code within **PIrANHA v0.4a3** repository is available "AS IS" under a 3-Clause BSD license. See the [LICENSE](LICENSE) file for more information.
 
 ## Citation
 
