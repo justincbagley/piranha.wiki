@@ -76,7 +76,7 @@ cp brew_piranha ~/bin/ ;
 
 ### Help
 
-Get the help text and a list of functions available in PIrANHA like so (notice <TAB> for dynamic completion): 
+Get the help text and a list of functions available in PIrANHA like so (notice `<TAB>` for dynamic completion): 
 
 ```bash
 piranha -h
