@@ -14,12 +14,12 @@ Downloading PIrANHA is easy, with two options: local install or Homebrew install
 ### Local install
 
 ```bash
-## 1. Download latest release using git and move into piranha directory:
+## Download latest release using git and move into piranha directory:
 cd ~ ; 
 git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
 cd piranha-master/ ;
 
-## 2. Install:
+## Install:
 cd install/ ;
 chmod u+x ./* ;
 local_piranha ;
