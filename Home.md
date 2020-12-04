@@ -31,8 +31,8 @@ Homebrew install
 
 **Three Homebrew Install Options:
 
-### **Recommended:**
-### 1. Development (cutting edge) Homebrew install 'by-hand':
+#### **Recommended:**
+#### 1. Development (cutting edge) Homebrew install 'by-hand':
 
 ```bash
 brew tap justincbagley/homebrew-piranha
@@ -46,7 +46,7 @@ echo "alias piranha=\"/usr/local/Cellar/piranha/${HEAD_VERSION}/piranha\"" >> ~/
 source ~/.bash_profile ;
 ```
 
-### 2. Regular Homebrew install 'by-hand':
+#### 2. Regular Homebrew install 'by-hand':
 
 ```
 brew tap justincbagley/homebrew-piranha
@@ -59,7 +59,7 @@ echo "alias piranha=\"/usr/local/Cellar/piranha/0.4a3/piranha\"" >> ~/.bash_prof
 source ~/.bash_profile ;
 ```
 
-### 3. Automated regular Homebrew install using installer:
+#### 3. Automated regular Homebrew install using installer:
 
 ```
 cd ~ ; 
