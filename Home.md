@@ -11,7 +11,7 @@ PIrANHA provides a set of tools for automating file processing and analysis in (
 
 Downloading PIrANHA is easy, with two options: local install or Homebrew install.
 
-Local install
+### Local install
 
 ```bash
 ## 1. Download latest release using git and move into piranha directory:
@@ -27,7 +27,7 @@ local_piranha ;
 cp local_piranha ~/bin/ ; # makes installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual)
 ```
 
-Homebrew install
+### Homebrew install
 
 Three Homebrew Install Options:
 
@@ -74,6 +74,7 @@ source ~/.bash_profile ;
 cp brew_piranha ~/bin/ ;
 ```
 
+### Help
 
 Get the help text and a list of functions available in PIrANHA like so (notice <TAB> for dynamic completion): 
 
@@ -88,6 +89,8 @@ Get the help text for a particular function:
 ```bash
 piranha -f <function> -h
 ```
+
+### Example usage
 
 Convert between DNA alignment formats like so:
 
