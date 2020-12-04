@@ -70,10 +70,11 @@ source ~/.bash_profile ;
 cp brew_piranha ~/bin/ ;
 ```
 
-Get the help text and a list of functions available in PIrANHA like so: 
+Get the help text and a list of functions available in PIrANHA like so (notice <TAB> for dynamic completion): 
 
 ```bash
 piranha -h
+piranha -f <TAB>
 piranha -f list
 ```
 
