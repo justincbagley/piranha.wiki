@@ -14,17 +14,18 @@ Downloading PIrANHA is easy, with two options: local install or Homebrew install
 ### Local install
 
 ```bash
-## Download latest release using git and move into piranha directory:
+# Download latest release using git and move into piranha directory:
 cd ~ ; 
 git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
 cd piranha-master/ ;
 
-## Install:
+# Install:
 cd install/ ;
 chmod u+x ./* ;
 local_piranha ;
-#
-cp local_piranha ~/bin/ ; # makes installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual)
+
+# Make installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual):
+cp local_piranha ~/bin/ ;
 ```
 
 ### Homebrew install
@@ -35,6 +36,7 @@ Three Homebrew Install Options:
 1. Development (cutting edge) Homebrew install 'by-hand':
 
 ```bash
+# Install:
 brew tap justincbagley/homebrew-piranha
 brew update
 brew install --HEAD piranha
@@ -69,7 +71,7 @@ cd install/ ;
 chmod u+x ./* ;
 brew_piranha ;
 source ~/.bash_profile ;
-#
+
 # Make installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual):
 cp brew_piranha ~/bin/ ;
 ```
