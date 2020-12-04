@@ -29,12 +29,12 @@ cp local_piranha ~/bin/ ; # makes installer available from command line, for fut
 
 Homebrew install
 
+**Three Homebrew Install Options:
+
+### **Recommended:**
+### 1. Development (cutting edge) Homebrew install 'by-hand':
+
 ```bash
-######## THREE HOMEBREW INSTALL OPTIONS:
-
-## **Recommended:**
-## 1A. Development (cutting edge) Homebrew install 'by-hand':
-
 brew tap justincbagley/homebrew-piranha
 brew update
 brew install --HEAD piranha
@@ -44,9 +44,11 @@ HEAD_VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\//
 # Add alias to ~/.bash_profile for automatic loading:
 echo "alias piranha=\"/usr/local/Cellar/piranha/${HEAD_VERSION}/piranha\"" >> ~/.bash_profile ;
 source ~/.bash_profile ;
+```
 
-## 1B. Regular Homebrew install 'by-hand':
+### 2. Regular Homebrew install 'by-hand':
 
+```
 brew tap justincbagley/homebrew-piranha
 brew update
 brew install piranha
@@ -55,9 +57,11 @@ echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
 # Add alias to ~/.bash_profile for automatic loading:
 echo "alias piranha=\"/usr/local/Cellar/piranha/0.4a3/piranha\"" >> ~/.bash_profile ;
 source ~/.bash_profile ;
+```
 
-## 1C. Automated regular Homebrew install using installer:
+### 3. Automated regular Homebrew install using installer:
 
+```
 cd ~ ; 
 git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
 cd piranha-master/ ;
@@ -69,6 +73,7 @@ source ~/.bash_profile ;
 # Make installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual):
 cp brew_piranha ~/bin/ ;
 ```
+
 
 Get the help text and a list of functions available in PIrANHA like so (notice <TAB> for dynamic completion): 
 
