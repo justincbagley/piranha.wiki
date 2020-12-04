@@ -51,6 +51,7 @@ source ~/.bash_profile ;
 2. Regular Homebrew install 'by-hand':
 
 ```
+# Install:
 brew tap justincbagley/homebrew-piranha
 brew update
 brew install piranha
@@ -64,9 +65,12 @@ source ~/.bash_profile ;
 3. Automated regular Homebrew install using installer:
 
 ```
+# Download:
 cd ~ ; 
 git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
 cd piranha-master/ ;
+
+# Install:
 cd install/ ;
 chmod u+x ./* ;
 brew_piranha ;
