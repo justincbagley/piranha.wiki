@@ -80,6 +80,46 @@ source ~/.bash_profile ;
 cp brew_piranha ~/bin/ ;
 ```
 
+### Updating PIrANHA (macOS example)
+
+1. Updating Homebrew install 'by-hand':
+
+```bash
+sed -i '' -e '/\#\#\ HOMEBREW\ PIrANHA\ ALIAS\:/,+1d' ~/.bash_profile ;
+
+brew update
+brew update
+brew upgrade --fetch-HEAD piranha
+
+echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
+HEAD_VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
+# Add alias to ~/.bash_profile for automatic loading:
+echo "alias piranha=\"/usr/local/Cellar/piranha/${HEAD_VERSION}/piranha\"" >> ~/.bash_profile ;
+source ~/.bash_profile ;
+```
+
+2. Automated Homebrew update using installer:
+
+```
+if [[ -s $(which brew_piranha) ]]; then
+	brew_piranha ;
+else
+	# Download:
+	cd ~ ; 
+	git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
+	cd piranha-master/ ;
+
+	# Install:
+	cd install/ ;
+	chmod u+x ./* ;
+	brew_piranha ;
+	source ~/.bash_profile ;
+
+	# Make installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual):
+	cp brew_piranha ~/bin/ ;
+fi
+```
+
 ### Help
 
 Get the help text and a list of functions available in PIrANHA like so (notice `<TAB>` for dynamic completion): 
