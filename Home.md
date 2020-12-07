@@ -37,9 +37,9 @@ Three Homebrew Install Options:
 
 ```bash
 # Install:
-brew tap justincbagley/homebrew-piranha
-brew update
-brew install --HEAD piranha
+brew tap justincbagley/homebrew-piranha ;
+brew update ;
+brew install --HEAD piranha ;
 
 echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
 HEAD_VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
@@ -53,9 +53,9 @@ source ~/.bash_profile ;
 
 ```bash
 # Install:
-brew tap justincbagley/homebrew-piranha
-brew update
-brew install piranha
+brew tap justincbagley/homebrew-piranha ;
+brew update ;
+brew install piranha ;
 
 echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
 VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
@@ -91,9 +91,9 @@ cp brew_piranha ~/bin/ ;
 sed -i '' -e '/\#\#\ HOMEBREW\ PIrANHA\ ALIAS\:/,+1d' ~/.bash_profile ;
 sed -i '' '/piranha\/.*\/completions\/init\.sh/d' ~/.bash_profile ;
 
-brew update
-brew update
-brew upgrade --fetch-HEAD piranha
+brew update ;
+brew update ;
+brew upgrade --fetch-HEAD piranha ;
 
 echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
 HEAD_VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
