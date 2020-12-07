@@ -28,7 +28,7 @@ local_piranha ;
 cp local_piranha ~/bin/ ;
 ```
 
-### Homebrew install
+### Homebrew install (on macOS)
 
 Three Homebrew Install Options:
 
