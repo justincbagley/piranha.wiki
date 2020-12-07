@@ -45,6 +45,7 @@ echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
 HEAD_VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
 # Add alias to ~/.bash_profile for automatic loading:
 echo "alias piranha=\"/usr/local/Cellar/piranha/${HEAD_VERSION}/piranha\"" >> ~/.bash_profile ;
+echo "source \"/usr/local/Cellar/piranha/${HEAD_VERSION}/completions/init.sh\"" >> ~/.bash_profile ;
 source ~/.bash_profile ;
 ```
 
@@ -57,8 +58,10 @@ brew update
 brew install piranha
 
 echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
+VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
 # Add alias to ~/.bash_profile for automatic loading:
-echo "alias piranha=\"/usr/local/Cellar/piranha/0.4a3/piranha\"" >> ~/.bash_profile ;
+echo "alias piranha=\"/usr/local/Cellar/piranha/${VERSION}/piranha\"" >> ~/.bash_profile ;
+echo "source \"/usr/local/Cellar/piranha/${VERSION}/completions/init.sh\"" >> ~/.bash_profile ;
 source ~/.bash_profile ;
 ```
 
@@ -86,6 +89,7 @@ cp brew_piranha ~/bin/ ;
 
 ```bash
 sed -i '' -e '/\#\#\ HOMEBREW\ PIrANHA\ ALIAS\:/,+1d' ~/.bash_profile ;
+sed -i '' '/piranha\/.*\/completions\/init\.sh/d' ~/.bash_profile ;
 
 brew update
 brew update
@@ -95,6 +99,7 @@ echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
 HEAD_VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
 # Add alias to ~/.bash_profile for automatic loading:
 echo "alias piranha=\"/usr/local/Cellar/piranha/${HEAD_VERSION}/piranha\"" >> ~/.bash_profile ;
+echo "source \"/usr/local/Cellar/piranha/${HEAD_VERSION}/completions/init.sh\"" >> ~/.bash_profile ;
 source ~/.bash_profile ;
 ```
 
