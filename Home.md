@@ -359,7 +359,7 @@ The DOI for PIrANHA, via [Zenodo](https://zenodo.org) (also indexed by [OpenAIRE
   Bagley, J.C. 2020. PIrANHA. Zenodo, Available at: http://doi.org/10.5281/zenodo.596766.  
 
 
-### UNINSTALL
+### Uninstall
 
 Uninstalling Homebrew `piranha`
 
