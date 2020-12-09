@@ -9,7 +9,40 @@ PIrANHA provides a set of tools for automating file processing and analysis in (
 
 >_NOTE:_ By convention, in all content we refer to this software package as "PIrANHA" and we write the name of the main script in the package as `piranha`.
 
-Downloading PIrANHA is easy, with two options: local install or Homebrew install.
+Downloading, installing, and upgrading PIrANHA (on macOS or Linux) is easy thanks to Homebrew distribution.
+
+### Homebrew install
+
+Two Homebrew Install Options:
+
+**Recommended:**
+1. Development (cutting edge) Homebrew install 'by-hand':
+
+```bash
+# Install:
+brew tap justincbagley/homebrew-piranha ;
+brew update ;
+brew install --HEAD piranha ;
+piranha -i ;
+```
+
+### Updating PIrANHA
+
+**Recommended:**
+1. Upgrading development (cutting edge) version:
+
+```bash
+# Uninstall:
+brew uninstall piranha && brew untap justincbagley/homebrew-piranha ;
+
+# Upgrade:
+brew tap justincbagley/homebrew-piranha ;
+brew update ;
+brew install --HEAD piranha ;
+piranha -i ;
+```
+
+<!-- Downloading and installing PIrANHA (on macOS or Linux) is easy, with two options: local install or Homebrew install.
 
 ### Local install
 
@@ -124,6 +157,8 @@ else
 	cp brew_piranha ~/bin/ ;
 fi
 ```
+-->
+
 
 ### Help
 
@@ -312,6 +347,17 @@ The DOI for PIrANHA, via [Zenodo](https://zenodo.org) (also indexed by [OpenAIRE
   Bagley, J.C. 2020. PIrANHA. Zenodo, Available at: http://doi.org/10.5281/zenodo.596766.  
 
 
-November 3, 2020 Justin C. Bagley, Jacksonville, AL, USA
+### UNINSTALL
+
+Uninstalling Homebrew `piranha`
+
+```bash
+# Uninstall:
+brew uninstall piranha && brew untap justincbagley/homebrew-piranha ;
+if [[ -f /usr/local/bin/local_piranha ]]; then rm -rf /usr/local/bin/local_piranha ; fi
+if [[ -f /usr/local/bin/brew_piranha ]]; then rm -rf /usr/local/bin/brew_piranha ; fi
+```
+
+December 9, 2020 Justin C. Bagley, Jacksonville, AL, USA
 
 [Next (Introduction) >>](https://github.com/justincbagley/piranha/wiki/1.-Introduction)
