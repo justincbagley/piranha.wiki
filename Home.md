@@ -179,6 +179,7 @@ Get the help text and a list of functions available in PIrANHA like so (notice `
 piranha -h
 piranha -f <TAB>
 piranha -f list
+piranha -s|--shortlist
 ```
 
 Get the help text for a particular function: 
