@@ -26,7 +26,7 @@ brew install --HEAD piranha ;
 piranha -i ;
 ```
 
-1. Regular Homebrew install 'by-hand':
+2. Regular Homebrew install 'by-hand':
 
 (Stable, but _not_ up to date.)
 
