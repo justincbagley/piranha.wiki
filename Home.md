@@ -26,6 +26,17 @@ brew install --HEAD piranha ;
 piranha -i ;
 ```
 
+1. Regular Homebrew install 'by-hand':
+
+(Stable, but _not_ up to date.)
+
+```bash
+# Install:
+brew tap justincbagley/homebrew-piranha ;
+brew update ;
+brew install piranha ;
+```
+
 ### Updating PIrANHA
 
 **Recommended:**
