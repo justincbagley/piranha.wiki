@@ -370,6 +370,6 @@ if [[ -f /usr/local/bin/local_piranha ]]; then rm -rf /usr/local/bin/local_piran
 if [[ -f /usr/local/bin/brew_piranha ]]; then rm -rf /usr/local/bin/brew_piranha ; fi
 ```
 
-_December 11, 2020 - Justin C. Bagley, Jacksonville, AL, USA_
+_December 11, 2020_ - _Justin C. Bagley, Jacksonville, AL, USA_
 
 [Next (Introduction) >>](https://github.com/justincbagley/piranha/wiki/1.-Introduction)
