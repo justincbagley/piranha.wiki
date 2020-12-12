@@ -13,6 +13,8 @@ Downloading, installing, and upgrading PIrANHA (on macOS or Linux) is easy thank
 
 ### Homebrew install
 
+[See here.](https://github.com/justincbagley/homebrew-piranha)
+
 Two Homebrew Install Options:
 
 **Recommended:**
