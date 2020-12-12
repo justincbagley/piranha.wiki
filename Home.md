@@ -9,7 +9,7 @@ PIrANHA provides a set of tools for automating file processing and analysis in (
 
 >_NOTE:_ By convention, in all content we refer to this software package as "PIrANHA" and we write the name of the main script in the package as `piranha`.
 
-Downloading, installing, and upgrading PIrANHA (on macOS or Linux) is easy thanks to Homebrew distribution.
+Downloading, installing, and upgrading PIrANHA (on macOS or Linux) is easy thanks to [Homebrew](https://brew.sh) distribution.
 
 ### Homebrew install
 
