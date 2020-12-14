@@ -22,7 +22,7 @@ Two Homebrew Install Options:
 
 ```bash
 # Install:
-brew tap justincbagley/homebrew-piranha ;
+brew tap justincbagley/homebrew-tap ;
 brew update ;
 brew install --HEAD piranha ;
 piranha -i ;
@@ -34,7 +34,7 @@ piranha -i ;
 
 ```bash
 # Install:
-brew tap justincbagley/homebrew-piranha ;
+brew tap justincbagley/homebrew-tap ;
 brew update ;
 brew install piranha ;
 ```
@@ -46,132 +46,14 @@ brew install piranha ;
 
 ```bash
 # Uninstall:
-brew uninstall piranha && brew untap justincbagley/homebrew-piranha ;
+brew uninstall piranha && brew untap justincbagley/homebrew-tap ;
 
 # Upgrade:
-brew tap justincbagley/homebrew-piranha ;
+brew tap justincbagley/homebrew-tap ;
 brew update ;
 brew install --HEAD piranha ;
 piranha -i ;
 ```
-
-<!-- Downloading and installing PIrANHA (on macOS or Linux) is easy, with two options: local install or Homebrew install.
-
-### Local install
-
-```bash
-# Download latest release using git and move into piranha directory:
-cd ~ ; 
-git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
-cd piranha-master/ ;
-
-# Install:
-cd install/ ;
-chmod u+x ./* ;
-local_piranha ;
-
-# Make installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual):
-cp local_piranha ~/bin/ ;
-```
-
-### Homebrew install (on macOS)
-
-Three Homebrew Install Options:
-
-**Recommended:**
-1. Development (cutting edge) Homebrew install 'by-hand':
-
-```bash
-# Install:
-brew tap justincbagley/homebrew-piranha ;
-brew update ;
-brew install --HEAD piranha ;
-
-echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
-HEAD_VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
-# Add alias to ~/.bash_profile for automatic loading:
-echo "alias piranha=\"/usr/local/Cellar/piranha/${HEAD_VERSION}/piranha\"" >> ~/.bash_profile ;
-echo "source \"/usr/local/Cellar/piranha/${HEAD_VERSION}/completions/init.sh\"" >> ~/.bash_profile ;
-source ~/.bash_profile ;
-```
-
-2. Regular Homebrew install 'by-hand':
-
-```bash
-# Install:
-brew tap justincbagley/homebrew-piranha ;
-brew update ;
-brew install piranha ;
-
-echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
-VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
-# Add alias to ~/.bash_profile for automatic loading:
-echo "alias piranha=\"/usr/local/Cellar/piranha/${VERSION}/piranha\"" >> ~/.bash_profile ;
-echo "source \"/usr/local/Cellar/piranha/${VERSION}/completions/init.sh\"" >> ~/.bash_profile ;
-source ~/.bash_profile ;
-```
-
-3. Automated regular Homebrew install using installer:
-
-```bash
-# Download:
-cd ~ ; 
-git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
-cd piranha-master/ ;
-
-# Install:
-cd install/ ;
-chmod u+x ./* ;
-brew_piranha ;
-source ~/.bash_profile ;
-
-# Make installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual):
-cp brew_piranha ~/bin/ ;
-```
-
-### Updating PIrANHA (macOS example)
-
-1. Updating Homebrew install 'by-hand':
-
-```bash
-sed -i '' -e '/\#\#\ HOMEBREW\ PIrANHA\ ALIAS\:/,+1d' ~/.bash_profile ;
-sed -i '' '/piranha\/.*\/completions\/init\.sh/d' ~/.bash_profile ;
-
-brew update ;
-brew update ;
-brew upgrade --fetch-HEAD piranha ;
-
-echo "#################### HOMEBREW PIrANHA ALIAS:" >> ~/.bash_profile ;
-HEAD_VERSION="$(which /usr/local/Cellar/piranha/*/piranha | sed 's/^.*piranha\///g; s/\/piranha//g')";
-# Add alias to ~/.bash_profile for automatic loading:
-echo "alias piranha=\"/usr/local/Cellar/piranha/${HEAD_VERSION}/piranha\"" >> ~/.bash_profile ;
-echo "source \"/usr/local/Cellar/piranha/${HEAD_VERSION}/completions/init.sh\"" >> ~/.bash_profile ;
-source ~/.bash_profile ;
-```
-
-2. Automated Homebrew update using installer:
-
-```bash
-if [[ -s $(which brew_piranha) ]]; then
-	brew_piranha ;
-else
-	# Download:
-	cd ~ ; 
-	git clone https://github.com/justincbagley/piranha.git ./piranha-master/ ;
-	cd piranha-master/ ;
-
-	# Install:
-	cd install/ ;
-	chmod u+x ./* ;
-	brew_piranha ;
-	source ~/.bash_profile ;
-
-	# Make installer available from command line, for future use (assuming ~/bin/ is in $PATH, as usual):
-	cp brew_piranha ~/bin/ ;
-fi
-```
--->
-
 
 ### Help
 
@@ -367,11 +249,11 @@ Uninstalling Homebrew `piranha`
 
 ```bash
 # Uninstall:
-brew uninstall piranha && brew untap justincbagley/homebrew-piranha ;
+brew uninstall piranha && brew untap justincbagley/homebrew-tap ;
 if [[ -f /usr/local/bin/local_piranha ]]; then rm -rf /usr/local/bin/local_piranha ; fi
 if [[ -f /usr/local/bin/brew_piranha ]]; then rm -rf /usr/local/bin/brew_piranha ; fi
 ```
 
-_December 11, 2020_ - _Justin C. Bagley, Jacksonville, AL, USA_
+_December 14, 2020_ - _Justin C. Bagley, Jacksonville, AL, USA_
 
 [Next (Introduction) >>](https://github.com/justincbagley/piranha/wiki/1.-Introduction)
