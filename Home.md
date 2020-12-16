@@ -47,18 +47,23 @@ source ~/.bash_profile ;
 ### Updating PIrANHA
 
 **Recommended:**
-1. Upgrading development (cutting edge) version:
+1. Upgrading to development (cutting edge) version:
 
 ```bash
+brew upgrade --fetch-HEAD piranha ;
+piranha -i ;
+```
+
+<!-- Unnecessary: 
+```
 # Uninstall:
 brew uninstall piranha && brew untap justincbagley/homebrew-tap ;
 
 # Upgrade:
 brew tap justincbagley/homebrew-tap ;
 brew update ;
-brew install --HEAD piranha ;
-piranha -i ;
 ```
+-->
 
 ### Help
 
